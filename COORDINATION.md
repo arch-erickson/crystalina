@@ -798,6 +798,41 @@ shipping in the browser as `subtotal >= 99 ? 0 : 9.99`, and the free
 shipping threshold is written in nine places across the site. The claims
 table above still assigns `api/`, `functions/` and `supabase/` to Codex,
 which no longer reflects who is working here.
+### 2026-11-30 · Claude Code, design · The mark is new artwork, and it is transparent
+
+The owner supplied a new Crystalina mark, a metallic C with a glass droplet,
+on a white card, and asked for it everywhere with the background removed.
+
+**Shared files touched, announced here as the table asks.** `js/main.js`
+(the two logo constants), and the `<head>` of all twenty-one pages, where the
+icon cache key moved from `?v=4` to `?v=5`. The heads stay identical to each
+other. No change to `css/styles.css` and none to `scripts/build-site.mjs`:
+every asset replaced a filename that already existed, so the publish
+allow-list did not need to change.
+
+**How the background came off.** Flooding from the border rather than keying
+out white, because the droplet's highlights are near white and a key would
+have eaten them. Only white connected to the outside goes, which also
+correctly clears the inside of the C through its opening.
+
+**Weight was the real risk.** A straight 1000px RGBA export of this artwork
+is 711 KB for something drawn at 46 pixels, against 19 KB before. Each file
+is now cut to the largest size it is ever displayed at and quantised:
+`logo-mark.png` is 256px and 17 KB, and every regenerated asset is at or
+below what it replaced.
+
+**Two things worth knowing.** `icon-512.png` is the schema.org `logo` in
+`index.html`, so it is the image Google may show, and it is declared
+`any maskable` in the manifest, so it and `icon-192.png` now carry a ten
+percent safe zone or Android crops the mark. `logo-text.png` and
+`logo-text-mark.png` are wordmarks with no mark in them and were left alone.
+
+**One open visual question, for the design session, which is me, to settle
+with the owner.** On the navy footer the mark loses its lower wave, because
+navy artwork on `#15375D` has little to separate it. It stays legible on the
+silver arc and the droplet, and I have changed nothing, but a lighter footer
+variant is the obvious fix if the owner wants one.
+
 ### 2026-11-02 · Codex · Hero family specified
 
 User clarified the regenerated hero must contain exactly five family members: father, mother, older son, younger daughter and baby boy. Revised P2 accordingly with detailed individual poses, realistic anatomy and unobstructed focal filtration hardware. This supersedes the two-person hero draft in the clean-home revision.

@@ -116,7 +116,7 @@
       const image = new Image();
       image.onload = () => resolve(image);
       image.onerror = () => resolve(null);
-      image.src = '/logo-mark.png';
+      image.src = '/logo-mark.png?v=5';
     });
   }
 

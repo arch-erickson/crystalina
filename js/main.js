@@ -132,8 +132,8 @@ const NAV_LINKS = [
 //  LOGO_MARK, the compact C + droplet mark (footer + favicon source).
 //  LOGO_LOCKUP, header lockup: the mark on the left + the trimmed wordmark on the right.
 //                The wordmark text is dark navy, so this only sits on light backgrounds.
-const LOGO_MARK = `<img src="/logo-mark.png" class="logo-mark" alt="Crystalina" width="48" height="48">`;
-const LOGO_LOCKUP = `<img src="/logo-mark.png" class="brand-mark" alt=""><img src="/logo-text.png" class="brand-wordmark" alt="Crystalina. Pure Water. Pure Life.">`;
+const LOGO_MARK = `<img src="/logo-mark.png?v=5" class="logo-mark" alt="Crystalina" width="48" height="48">`;
+const LOGO_LOCKUP = `<img src="/logo-mark.png?v=5" class="brand-mark" alt=""><img src="/logo-text.png?v=5" class="brand-wordmark" alt="Crystalina. Pure Water. Pure Life.">`;
 
 /* ---------- header ---------- */
 function navItem(link, active) {
